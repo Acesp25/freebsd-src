@@ -59,5 +59,6 @@
 #define	EXTERR_CAT_TTY		22
 #define	EXTERR_CAT_GEOMZONED	23
 #define	EXTERR_CAT_VFSVNOPS	24
+#define	EXTERR_CAT_VEB		24
 
 #endif
